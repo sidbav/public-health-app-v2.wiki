@@ -1,9 +1,19 @@
+**Adding the Heroku App to your local copy of the repo (This only needs to be ran once, I think you need to be signed into the Heroku CLI):**
+```
+heroku git:remote -a healthapp
+```
+
 Run these commands after merging changes on to the main branch (After a PR) so that the latest changes can be deployed to Heroku.
 
-* git checkout main
-* git pull
-* git push heroku main --> to push the current head of your main branch to Heroku
-* heroku run rake db:migrate  --> for database migration
+```
+git checkout main && git pull
+```
+```
+git push heroku main # --> to push the current head of your main branch to Heroku
+```
+```
+heroku run rake db:migrate # --> for database migration on Heroku side of things. 
+```
 
 Verify your changes and here is the link for the app: https://healthapp.herokuapp.com/
 
