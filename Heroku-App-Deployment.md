@@ -6,3 +6,6 @@ Run these commands after merging changes on to the main branch so that it can be
 * heroku run rake db:migrate  --> for database migration
 
 Verify your changes and here is the link for the app: https://healthapp.herokuapp.com/
+
+Test out your new feature and MAKE SURE it works as expected, if there are any issues, ROLLBACK to the last working version. Refer to rollback instructions here: https://blog.heroku.com/releases-and-rollbacks#rollbacks 
+- I recommend if doing a rollback DO it in the dashboard since it is very user friendly. 
