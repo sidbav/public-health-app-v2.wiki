@@ -1,4 +1,4 @@
-Run these commands after merging changes on to the main branch so that it can be deployed to heroku.
+Run these commands after merging changes on to the main branch (After a PR) so that the latest changes can be deployed to Heroku.
 
 * git checkout main
 * git pull
