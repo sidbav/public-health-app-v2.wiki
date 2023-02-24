@@ -14,7 +14,7 @@ git push heroku main # --> to push the current head of your main branch to Herok
 ```
 heroku run rake db:migrate # --> for database migration on Heroku side of things. 
 
-heroku run rake db:seed # --> for seeding the database on Heroku with required tables. db/The seed.rb file should have tables that are not in the database.
+heroku run rake db:seed # --> for seeding the database on Heroku with required tables. The db/seed.rb file should have tables that are not in the database.
 ```
 
 Verify your changes and here is the link for the app: https://healthapp.herokuapp.com/
