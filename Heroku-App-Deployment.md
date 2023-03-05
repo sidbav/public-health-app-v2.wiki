@@ -13,7 +13,9 @@ git push heroku main # --> to push the current head of your main branch to Herok
 ```
 ```
 heroku run rake db:migrate # --> for database migration on Heroku side of things. 
-
+```
+## SEEDING DOES NOT NEED TO BE RAN EVERYTIME WE DEPLOY! This is something that in theory should only be ran ONCE!
+```
 heroku run rake db:seed # --> for seeding the database on Heroku with required tables. The db/seed.rb file should have tables that are not in the database.
 ```
 
