@@ -12,6 +12,7 @@ Steps to shift to Postgres for local development:
    4. 'rails db:seed'
 
 5. install the PostgreSQL extension in VS code by Chris Kolkman and follow the gif given in description.
+6. to view any database go to PostgresSQL Explorer from lefthand side toolbar, and right-click on the table you want and select the top 1000 rows. Alternatively you can run any query by 'New Query' option, write some sql query and selecting all the statements, right click select run query.
 
 Done!!
 
