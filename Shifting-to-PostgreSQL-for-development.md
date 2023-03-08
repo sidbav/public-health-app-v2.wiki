@@ -9,3 +9,5 @@ Steps to shift to Postgres for local development:
 5. install the PostgreSQL extension in VS code by Chris Kolkman and follow the gif given in description.
 
 Done!!
+
+For MacOS, pretty much just install this app -> https://postgresapp.com/, and keep it running, and essentially just follow the steps from 4 - 6 and you it should work. 
