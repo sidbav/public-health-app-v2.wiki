@@ -1,4 +1,4 @@
-This wiki is specifically for windows, but for mac you can follow the [this medium article](https://medium.com/geekculture/ruby-on-rails-switch-from-sqlite3-to-postgres-590009645c25) for initial installation and other steps are same.
+This wiki is specifically for windows, but for mac you can follow the [this medium article](https://medium.com/geekculture/ruby-on-rails-switch-from-sqlite3-to-postgres-590009645c25) for initial installation (to be able to run step 3 successfully)and other steps are same.
 
 Steps to shift to Postgres for local development:
 1. Install PostgreSQL for windows using this [installer](https://sbp.enterprisedb.com/getfile.jsp?fileid=1258320), during installation it will ask for superuser password (set it to something simple and remember it)
