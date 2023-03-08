@@ -5,7 +5,12 @@ Steps to shift to Postgres for local development:
 2. add the environment variable path for PostgreSQL [refer this](https://sqlbackupandftp.com/blog/setting-windows-path-for-postgres-tools)
 3. you can now check in command prompt and run 'psql --version' it should display 'psql (PostgreSQL) 15.2' if correctly installed and path is mentioned
 4. pull the latest commit for shifting to PostgreSQL locally and change the password in database.yml to your superuser passowrd. (Dont know for sure same database.yml file would work or not)
-5. open terminal in your app, run 'rails db:setup', then 'rails db:rollback STEP=10000', then 'rails db:migrate'
+5. open terminal in your app, run
+   1. 'rails db:setup'
+   2. 'rails db:rollback STEP=10000'
+   3. 'rails db:migrate'
+   4. 'rails db:seed'
+
 5. install the PostgreSQL extension in VS code by Chris Kolkman and follow the gif given in description.
 
 Done!!
