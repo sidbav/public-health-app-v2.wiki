@@ -1,0 +1,11 @@
+This wiki is specifically for windows, but for mac you can follow the [this medium article](https://medium.com/geekculture/ruby-on-rails-switch-from-sqlite3-to-postgres-590009645c25) for initial installation and other steps are same.
+
+Steps to shift to Postgres for local development:
+1. Install PostgreSQL for windows using this [installer](https://sbp.enterprisedb.com/getfile.jsp?fileid=1258320), during installation it will ask for superuser password (set it to something simple and remember it)
+2. add the environment variable path for PostgreSQL [refer this](https://sqlbackupandftp.com/blog/setting-windows-path-for-postgres-tools)
+3. you can now check in command prompt and run 'psql --version' it should display 'psql (PostgreSQL) 15.2' if correctly installed and path is mentioned
+4. pull the latest commit for shifting to PostgreSQL locally and change the password in database.yml to your superuser passowrd. (Dont know for sure same database.yml file would work or not)
+5. open terminal in your app, run rake db:setup and rake db:migrate
+5. install the PostgreSQL extension in VS code by Chris Kolkman and follow the gif given in description.
+
+Done!!
