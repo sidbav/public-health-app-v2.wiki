@@ -1,3 +1,23 @@
+### Heroku Installation:
+
+Install [Heroku command line tool](https://devcenter.heroku.com/articles/heroku-cli#install-with-ubuntu-debian-apt-get)
+
+### Authenticate with Heroku CLI:
+
+Run heroku login and follow the prompts.
+For terminal without a browser, follow [these steps](https://devcenter.heroku.com/articles/authentication#logging-in-without-a-browser).
+Navigate to your app's root directory.
+
+Create a new app "container" on Heroku using `heroku create <APP NAME>`.
+
+Verify the association by running `git remote show heroku`.
+
+Deploy your app using `git push heroku main`.
+
+Access your app https://<APP NAME>.herokuapp.com.
+
+
+
 **Adding the Heroku App to your local copy of the repo (This only needs to be ran once, I think you need to be signed into the Heroku CLI):**
 ```
 heroku git:remote -a healthapp
