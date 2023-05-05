@@ -1,12 +1,12 @@
 Connecting to the database
 
-First, start by downloading TablePlus
+First, start by downloading [TablePlus](https://tableplus.com/)
 
 After downloading and installing TablePlus, you can open it and
 select the '+' next to the field that says 'search for connection'
 when the dropdown list appears, select "Import from URL..."
 
-Then navigate to Heroku (https://dashboard.heroku.com/apps/healthapp/settings)
+Then navigate to Heroku (https://dashboard.heroku.com/apps/<APP NAME>/settings)
 navigate to the "Reveal Config Vars" and once it is open, copy the link in the 
 DATABASE_URL category.
 
